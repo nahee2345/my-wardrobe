@@ -16,13 +16,18 @@
       "https://www.musinsa.com/content/1544953340652871144",
       "https://www.musinsa.com/content/1422804796161239908",
       "https://www.musinsa.com/content/1564814994672059002",
-      "https://www.musinsa.com/content/1481885631875142010"
+      "https://www.musinsa.com/content/1481885631875142010",
+      "https://www.musinsa.com/content/1478616630923260190",
+      "https://www.musinsa.com/content/1483714094850528788",
+      "https://www.musinsa.com/content/1542330856015699890"
     ],
     "캐주얼": [
       "https://www.musinsa.com/content/1531827937816358520",
       "https://www.musinsa.com/content/1417735304808969044",
       "https://www.musinsa.com/content/1574284323337721829",
-      "https://www.musinsa.com/content/1542357065525137685"
+      "https://www.musinsa.com/content/1542357065525137685",
+      "https://www.musinsa.com/content/1495700888708167704",
+      "https://www.musinsa.com/content/1570685767796806292"
     ],
     "클래식": [
       "https://www.musinsa.com/content/1557583956659936761",
@@ -30,19 +35,25 @@
       "https://www.musinsa.com/content/1544199363626908813"
     ],
     "러블리": [
-      "https://www.musinsa.com/content/mz/65073"
+      "https://www.musinsa.com/content/mz/65073",
+      "https://www.musinsa.com/content/1560186053091264998"
     ],
     "빈티지": [
       "https://www.musinsa.com/content/1496758189457659771",
       "https://www.musinsa.com/content/1499275863618812073",
       "https://www.musinsa.com/content/1480437202875603904",
       "https://www.musinsa.com/content/1519583449008810229",
-      "https://www.musinsa.com/content/1548881842873076113"
+      "https://www.musinsa.com/content/1548881842873076113",
+      "https://www.musinsa.com/content/1551455085936496353",
+      "https://www.musinsa.com/content/1536619988644904744",
+      "https://www.musinsa.com/content/1541996594895811146"
     ],
     "페미닌": [
       "https://www.musinsa.com/content/1569215922214175860",
       "https://www.musinsa.com/content/1523861219393100784",
-      "https://www.musinsa.com/content/1468067716442198813"
+      "https://www.musinsa.com/content/1468067716442198813",
+      "https://www.musinsa.com/content/1555079754616249154",
+      "https://www.musinsa.com/content/1547417701016959009"
     ],
     "발레코어": [
       "https://www.musinsa.com/content/1407554592982536188",
@@ -154,5 +165,70 @@
     "instagram": {
       "status": "login limited; no individual posts verified"
     }
+  },
+  "balancedDiscovery": {
+    "policy": "No retailer priority except original outfit brand for exact product matching. Seek diverse sources and maximize unique outfits; no upper limit. Review reuse permission before publishing images.",
+    "sources": [
+      {
+        "retailer": "유니클로",
+        "url": "https://www.uniqlo.com/kr/ko/special-feature/cp/style-hint/season-styling/women"
+      },
+      {
+        "retailer": "유니클로",
+        "url": "https://www.uniqlo.com/kr/ko/stylingbook/stylehint/women?model=stylehint_user"
+      },
+      {
+        "retailer": "유니클로",
+        "url": "https://www.uniqlo.com/kr/ko/stylehint/13239969/E482815-000?offset=0",
+        "style": "클래식"
+      },
+      {
+        "retailer": "유니클로",
+        "url": "https://www.uniqlo.com/kr/ko/stylehint/14776837/E488167-000?offset=0",
+        "style": "러블리"
+      },
+      {
+        "retailer": "미쏘",
+        "url": "https://mixxo.com/p/planshop?exhibitionNo=202611001119",
+        "style": "클래식"
+      },
+      {
+        "retailer": "미쏘",
+        "url": "https://mixxo.com/p/planshop?exhibitionNo=202611001102"
+      },
+      {
+        "retailer": "에잇세컨즈",
+        "url": "https://www.ssfshop.com/8seconds/main?brandShopNo=BDMA07A01&brndShopId=8SBSS"
+      },
+      {
+        "retailer": "지그재그",
+        "url": "https://zigzag.kr/privatelookbook"
+      },
+      {
+        "retailer": "지그재그",
+        "url": "https://zigzag.kr/alluregirl"
+      },
+      {
+        "retailer": "지그재그",
+        "url": "https://zigzag.kr/fashion-day"
+      },
+      {
+        "retailer": "리리앤코",
+        "url": "https://ririnco.com/category/%EB%A3%A9%EB%B6%81-lookbook/572/"
+      },
+      {
+        "retailer": "로미스토리",
+        "url": "https://romistory.com/product/55-120%F0%9F%A4%8E2%EC%B2%9C%EC%9E%A5%ED%8C%90%EB%A7%A4%EC%85%8B%EC%97%85%EB%A3%A9%EC%8B%AC%ED%94%8C%EB%A6%AC%EC%8B%B1%EA%B8%80-%EC%9E%90%EC%BC%93/69153/",
+        "style": "클래식"
+      },
+      {
+        "retailer": "츄",
+        "url": "https://www.chuu.co.kr/index.html"
+      },
+      {
+        "retailer": "29CM",
+        "url": "https://www.29cm.co.kr/content/29-brand-manual/2026/07/plasticproduct"
+      }
+    ]
   }
 }
