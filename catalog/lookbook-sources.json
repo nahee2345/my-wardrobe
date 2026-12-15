@@ -1,0 +1,41 @@
+{
+  "targetPerStyle": 70,
+  "minReviewedPerStyle": 50,
+  "status": "source_candidates_only",
+  "sources": {
+    "모리걸": [
+      "https://www.musinsa.com/content/1470307365102164016",
+      "https://www.musinsa.com/content/1536190686897940484",
+      "https://www.musinsa.com/content/1413040030467437812"
+    ],
+    "미니멀": [
+      "https://www.musinsa.com/content/1531203095538708452",
+      "https://www.musinsa.com/content/1488411789288461864",
+      "https://www.musinsa.com/content/1541693385929159845"
+    ],
+    "캐주얼": [
+      "https://www.musinsa.com/content/1531827937816358520",
+      "https://www.musinsa.com/content/1417735304808969044",
+      "https://www.musinsa.com/content/1574284323337721829"
+    ],
+    "클래식": [
+      "https://www.musinsa.com/content/1557583956659936761"
+    ],
+    "러블리": [
+      "https://www.musinsa.com/content/mz/65073"
+    ],
+    "빈티지": [
+      "https://www.musinsa.com/content/1496758189457659771",
+      "https://www.musinsa.com/content/1499275863618812073",
+      "https://www.musinsa.com/content/1480437202875603904"
+    ],
+    "페미닌": [
+      "https://www.musinsa.com/content/1569215922214175860",
+      "https://www.musinsa.com/content/1523861219393100784",
+      "https://www.musinsa.com/content/1468067716442198813"
+    ],
+    "발레코어": [
+      "https://www.musinsa.com/content/1407554592982536188"
+    ]
+  }
+}
