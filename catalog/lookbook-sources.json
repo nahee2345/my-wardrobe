@@ -1,6 +1,6 @@
 {
-  "targetPerStyle": 70,
-  "minReviewedPerStyle": 50,
+  "targetPerStyle": 280,
+  "minReviewedPerStyle": 200,
   "status": "source_candidates_only",
   "sources": {
     "모리걸": [
@@ -230,5 +230,29 @@
         "url": "https://www.29cm.co.kr/content/29-brand-manual/2026/07/plasticproduct"
       }
     ]
+  },
+  "seasonalTargets": {
+    "seasons": [
+      "봄",
+      "여름",
+      "가을",
+      "겨울"
+    ],
+    "rawPerStyleSeason": 70,
+    "uniqueApprovedPerStyleSeason": 50,
+    "rawTotal": 2240,
+    "uniqueApprovedTotal": 1600,
+    "maximum": null,
+    "countPolicy": "Count distinct outfits, not alternate angles; assign primary style and season for quota accounting; additional tags allowed but do not inflate total.",
+    "diversity": [
+      "retailer",
+      "brand",
+      "garment combination",
+      "color",
+      "silhouette",
+      "occasion",
+      "temperature"
+    ],
+    "publication": "Verify image reuse permission and direct product URLs; no search-page fallback."
   }
 }
