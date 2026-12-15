@@ -1,0 +1,39 @@
+name: Audit outfit image URLs
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/audit-outfit-images.yml'
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check registered outfit image URLs
+        run: |
+          python - <<'PY'
+          import re,json,urllib.request,concurrent.futures,hashlib,collections
+          s=open('index.html').read()
+          rows=json.loads(re.search(r'const photoLooks=(\[[^\n]+\]);',s).group(1))
+          excluded={'프레피','스트릿','스포티','스트릿 모리걸'}
+          rows=[r for r in rows if r['style'] not in excluded]
+          def check(r):
+              try:
+                  req=urllib.request.Request(r['url'],headers={'User-Agent':'Mozilla/5.0'})
+                  with urllib.request.urlopen(req,timeout=20) as f:
+                      ct=f.headers.get('Content-Type','')
+                      data=f.read(15000000)
+                      valid=ct.startswith('image/') and len(data)>1000
+                      return r['title'],f.status,ct,len(data),hashlib.sha256(data).hexdigest() if valid else '',valid
+              except Exception as e:
+                  return r['title'],str(e),'',0,'',False
+          with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
+              results=list(pool.map(check,rows))
+          for title,status,ct,size,digest,valid in results:
+              print(json.dumps(dict(title=title,status=status,mime=ct,bytes=size,valid=valid,sha256=digest),ensure_ascii=False))
+          ok=[r for r in results if r[-1]]
+          print('SUMMARY total=%d accessible=%d unique_content=%d failures=%d'%(len(rows),len(ok),len(set(r[-2] for r in ok)),len(rows)-len(ok)))
+          if len(ok)!=len(rows): raise SystemExit(1)
+          PY
