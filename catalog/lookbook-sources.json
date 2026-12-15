@@ -64,5 +64,75 @@
       "url": "https://www.musinsa.com/content/cms/12131",
       "count": 12
     }
-  ]
+  ],
+  "additionalCandidates": {
+    "status": "keyword matched source pages; outfit images, reuse rights, and style require review",
+    "sources": {
+      "모리걸": [
+        "https://m.a-bly.com/content/style/541903/detail",
+        "https://m.a-bly.com/content/style/379921/detail",
+        "https://m.a-bly.com/content/style/546864/detail",
+        "https://m.a-bly.com/content/style/515655/detail",
+        "https://m.a-bly.com/content/style/141643/detail",
+        "https://m.a-bly.com/content/style/373459/detail",
+        "https://m.a-bly.com/content/style/482049/detail",
+        "https://m.a-bly.com/content/style/86307/detail",
+        "https://m.a-bly.com/content/style/399350/detail",
+        "https://m.a-bly.com/content/style/297922/detail"
+      ],
+      "미니멀": [
+        "https://m.a-bly.com/content/style/197787/detail",
+        "https://m.a-bly.com/content/style/488021/detail",
+        "https://m.a-bly.com/content/style/408634/detail"
+      ],
+      "캐주얼": [
+        "https://m.a-bly.com/content/style/310990/detail",
+        "https://m.a-bly.com/content/style/546753/detail",
+        "https://m.a-bly.com/content/style/531101/detail"
+      ],
+      "클래식": [
+        "https://m.a-bly.com/content/style/147043/detail",
+        "https://m.a-bly.com/content/style/339240/detail",
+        "https://m.a-bly.com/content/style/362707/detail"
+      ],
+      "러블리": [
+        "https://m.a-bly.com/content/style/45678/detail",
+        "https://m.a-bly.com/content/style/539835/detail",
+        "https://m.a-bly.com/content/style/527680/detail",
+        "https://m.a-bly.com/content/style/127709/detail"
+      ],
+      "빈티지": [
+        "https://m.a-bly.com/content/style/177691/detail",
+        "https://m.a-bly.com/content/style/549343/detail",
+        "https://m.a-bly.com/content/style/230457/detail"
+      ],
+      "페미닌": [
+        "https://m.a-bly.com/content/style/203405/detail"
+      ],
+      "발레코어": [
+        "https://m.a-bly.com/content/style/421480/detail",
+        "https://m.a-bly.com/content/style/288221/detail",
+        "https://m.a-bly.com/content/style/500020/detail"
+      ]
+    },
+    "zigzag": {
+      "lookbook": [
+        "https://zigzag.kr/events/339d86b8-b49b-4aa7-933b-be240b0a1d3d"
+      ],
+      "products": [
+        "https://zigzag.kr/catalog/products/162363762",
+        "https://zigzag.kr/catalog/products/169174946",
+        "https://zigzag.kr/catalog/products/127353835",
+        "https://zigzag.kr/catalog/products/156230695",
+        "https://zigzag.kr/catalog/products/170387413",
+        "https://zigzag.kr/catalog/products/129798997",
+        "https://zigzag.kr/catalog/products/159738750",
+        "https://zigzag.kr/catalog/products/158924558",
+        "https://zigzag.kr/catalog/products/100663755"
+      ]
+    },
+    "instagram": {
+      "status": "login limited; no individual posts verified"
+    }
+  }
 }
