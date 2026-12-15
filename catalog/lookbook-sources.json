@@ -11,15 +11,23 @@
     "미니멀": [
       "https://www.musinsa.com/content/1531203095538708452",
       "https://www.musinsa.com/content/1488411789288461864",
-      "https://www.musinsa.com/content/1541693385929159845"
+      "https://www.musinsa.com/content/1541693385929159845",
+      "https://www.musinsa.com/content/1547410130230421361",
+      "https://www.musinsa.com/content/1544953340652871144",
+      "https://www.musinsa.com/content/1422804796161239908",
+      "https://www.musinsa.com/content/1564814994672059002",
+      "https://www.musinsa.com/content/1481885631875142010"
     ],
     "캐주얼": [
       "https://www.musinsa.com/content/1531827937816358520",
       "https://www.musinsa.com/content/1417735304808969044",
-      "https://www.musinsa.com/content/1574284323337721829"
+      "https://www.musinsa.com/content/1574284323337721829",
+      "https://www.musinsa.com/content/1542357065525137685"
     ],
     "클래식": [
-      "https://www.musinsa.com/content/1557583956659936761"
+      "https://www.musinsa.com/content/1557583956659936761",
+      "https://www.musinsa.com/content/cms/9939",
+      "https://www.musinsa.com/content/1544199363626908813"
     ],
     "러블리": [
       "https://www.musinsa.com/content/mz/65073"
@@ -27,7 +35,9 @@
     "빈티지": [
       "https://www.musinsa.com/content/1496758189457659771",
       "https://www.musinsa.com/content/1499275863618812073",
-      "https://www.musinsa.com/content/1480437202875603904"
+      "https://www.musinsa.com/content/1480437202875603904",
+      "https://www.musinsa.com/content/1519583449008810229",
+      "https://www.musinsa.com/content/1548881842873076113"
     ],
     "페미닌": [
       "https://www.musinsa.com/content/1569215922214175860",
@@ -35,7 +45,24 @@
       "https://www.musinsa.com/content/1468067716442198813"
     ],
     "발레코어": [
-      "https://www.musinsa.com/content/1407554592982536188"
+      "https://www.musinsa.com/content/1407554592982536188",
+      "https://www.musinsa.com/content/cms/12131",
+      "https://www.musinsa.com/content/1409416985273480919",
+      "https://www.musinsa.com/content/1360075595551194140"
     ]
-  }
+  },
+  "observedImageCounts": [
+    {
+      "url": "https://www.musinsa.com/content/1547410130230421361",
+      "count": 23
+    },
+    {
+      "url": "https://www.musinsa.com/content/1470307365102164016",
+      "count": 19
+    },
+    {
+      "url": "https://www.musinsa.com/content/cms/12131",
+      "count": 12
+    }
+  ]
 }
